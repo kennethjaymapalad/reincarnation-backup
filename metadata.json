@@ -1,0 +1,6 @@
+{
+  "name": "Memory Core Portal",
+  "description": "An immersive digital vault, interactive memory journal, and storytelling archive styled in a high-fidelity cybernetic console theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
